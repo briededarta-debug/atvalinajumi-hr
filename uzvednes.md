@@ -19,4 +19,6 @@ Nolasi aktuālos pieteikumus un saskaiti tos pēc statusa. Pēc jauna pieteikuma
 ## Kā pārbaudīju datu aktualitāti
 Pēc Annas Liepas pieteikuma iesniegšanas atkārtoju jautājumu Claude. Pieteikumu skaits pieauga no 22 līdz 23. Pārbaudīju arī, vai Claude atpazīst, ka Pētera Sniega sarakstā nav.
 ## Secinājums
-No kursa parauga https://github.com/Protagors/plaukts-noliktava pārņēmu ideju dokumentāciju sadalīt pēc lasītāja vajadzībām. Man vērtīgākā pārbaude bija atkārtotais jautājums, jo varēju salīdzināt arī jaunā ieraksta numuru un statusu.
+Pārbaudot lietotni, sapratu, cik svarīgi ir precīzi aprakstīt, ko sagaidu pēc katras darbības. Piemēram, ar HR atslēgas ievades lauku vien nepietika. Man vajadzēja arī pogu, ar kuru pieslēgties, un skaidru apstiprinājumu, ka varu turpināt darbu. Savukārt pēc pieteikuma iesniegšanas salīdzināju gan kopējo skaitu, gan jaunā pieteikuma numuru. Tā pārliecinājos, ka Claude redz tieši to pieteikumu, kuru tikko iesniedzu.
+## Izmantotais paraugs
+Kursa paraugu “Plaukts” izmantoju dokumentācijas struktūras un prezentācijas secības izvēlei. https://plaukts-noliktava.onrender.com/prezentacija
