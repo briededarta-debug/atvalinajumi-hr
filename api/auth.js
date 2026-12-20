@@ -1,0 +1,1 @@
+export default function handler(req,res){res.setHeader('Cache-Control','no-store');if(req.method!=='POST')return res.status(405).end();return res.status(process.env.HR_ADMIN_KEY&&req.headers.authorization==='Bearer '+process.env.HR_ADMIN_KEY?200:401).json({});}
