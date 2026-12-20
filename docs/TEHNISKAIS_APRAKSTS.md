@@ -22,3 +22,7 @@ Pārbaudīju iesniegšanu un apstiprināšanu. Claude demonstrācijā 22 → 23 
 
 ## Pieprasījuma ceļš
 index.html ielādē datus ar GET /api/data. Darbinieks nosūta POST uz to pašu adresi. lib/validation.js pārbauda datumus, darbinieka identifikatoru, veidu un komentāru līdz 500 rakstzīmēm. HR izmanto POST /api/auth atslēgas pārbaudei. PATCH /api/data un POST /api/import katrs atsevišķi pārbauda HR atslēgu. Saite /?admin=1&request=100003 atver vienu ierakstu. Adreses parametrs nepiešķir tiesības mainīt datus.
+
+
+## MCP savienojuma pārbaude
+Atver https://atvalinajumi-hr.vercel.app/api/mcp pārlūkā. Lapa pārbauda četrus rīkus ar POST pieprasījumiem. Ja visi darbojas, bet Claude neatbild, pārbaudi, vai sarunai ir pievienots un atļauts pareizais savienotājs.

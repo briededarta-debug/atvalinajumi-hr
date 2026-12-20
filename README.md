@@ -11,3 +11,7 @@ Dārta Briede • Atvaļinājumu plānošana veikalu tīklā ar demonstrācijas 
 
 ## Claude
 Savienotāja adrese https://atvalinajumi-hr.vercel.app/api/mcp pieņem POST. Pieejami list_employees, list_leave_requests, find_overlaps un leave_balances. Rīki tikai lasa. Dati ir publiski, tāpēc neievadi īstu cilvēku informāciju.
+
+
+## MCP savienojuma pārbaude
+Atver https://atvalinajumi-hr.vercel.app/api/mcp pārlūkā. Lapa pārbauda četrus rīkus ar POST pieprasījumiem. Ja visi darbojas, bet Claude neatbild, pārbaudi, vai sarunai ir pievienots un atļauts pareizais savienotājs.

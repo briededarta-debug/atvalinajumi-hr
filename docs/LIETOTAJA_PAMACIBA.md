@@ -107,3 +107,7 @@ Claude tikai lasa datus. Lēmumus pieņem HR lietotnē. Demonstrācijā pēc jau
 
 ## 8. Drošība un turpmākā attīstība
 Neievadi īstus personas datus. Darbinieka izvēle nav autentifikācija. Pirms ieviešanas jānodrošina individuāla piekļuve, vēlams ar esošo kases sistēmas identitāti, ja tā atbalsta SSO vai drošu integrāciju. Kases paroles netiek kopētas. Jāievieš servera lomu pārbaudes, aizsargāts MCP, audita žurnāls un maiņu grafiki.
+
+
+## MCP savienojuma pārbaude
+Atver https://atvalinajumi-hr.vercel.app/api/mcp pārlūkā. Lapa pārbauda četrus rīkus ar POST pieprasījumiem. Ja visi darbojas, bet Claude neatbild, pārbaudi, vai sarunai ir pievienots un atļauts pareizais savienotājs.

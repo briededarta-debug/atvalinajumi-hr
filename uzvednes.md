@@ -14,7 +14,9 @@ Sagatavo divus CSV importa režīmus, lai varētu ielādēt darbiniekus vai atja
 Nolasi aktuālos pieteikumus un saskaiti tos pēc statusa. Pēc jauna pieteikuma iesniegšanas atkārto vaicājumu. Pārbaudi arī, kādu atbildi saņemšu par darbinieku, kura sarakstā nav.
 ## Ko laboju pēc pārbaudēm
 **Pieslēgšanās.** Pirmajā versijā ievadīju HR atslēgu, bet nebija pogas un Enter nedeva rezultātu. Lūdzu pievienot pogu, Enter atbalstu un servera pārbaudi. Pēc izmaiņām varēju apstiprināt pieteikumu.
-**Viena ieraksta skats.** Salīdzinot sākotnējo tabulu ar O1 prasību, konstatēju, ka pieteikumu nevar atvērt atsevišķi. Ar MI palīdzību pievienoju saiti “Skatīt” un ieraksta numuru lapas adresē.
-**Pārbaužu izvēle.** Sākotnējais MI ieteikums veikt piecus dažādus vaicājumus neaptvēra T2 prasības. Salīdzināju plānu ar darba lapu un atkārtoju vienu jautājumu pēc izmaiņām. Pieteikumu skaits pieauga no 22 līdz 23. Pārbaudīju arī neesošu darbinieku.
+**Viena ieraksta skats.** Sākotnējā versijā pieteikumu varēja apskatīt tikai kopējā sarakstā. Šis trūkums atklājās, pārskatot lietotnes funkcijas. Ar MI palīdzību pievienoju saiti “Skatīt” un ieraksta numuru lapas adresē.
+**MCP saite pārlūkā.** Kad atvēru MCP adresi, nevarēju pārliecināties, vai serveris darbojas. Lūdzu pārbaudīt savienojumu. Koda pārbaudē atklājās, ka pārlūka GET pieprasījumam serveris atbildēja ar kļūdu 405. Ar MI palīdzību pievienoju lapu, kas nosūta POST pieprasījumus un parāda katra rīka rezultātu.
+## Kā pārbaudīju datu aktualitāti
+Pēc Annas Liepas pieteikuma iesniegšanas atkārtoju jautājumu Claude. Pieteikumu skaits pieauga no 22 līdz 23. Pārbaudīju arī, vai Claude atpazīst, ka Pētera Sniega sarakstā nav.
 ## Secinājums
 No kursa parauga https://github.com/Protagors/plaukts-noliktava pārņēmu ideju dokumentāciju sadalīt pēc lasītāja vajadzībām. Man vērtīgākā pārbaude bija atkārtotais jautājums, jo varēju salīdzināt arī jaunā ieraksta numuru un statusu.
