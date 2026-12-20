@@ -1,9 +1,20 @@
-# Uzvedņu žurnāls
-## 1. Tēmas izvēle
-Lietotāja lūdza izveidot ar HR darbu saistītu, viegli pārvaldāmu noslēguma projektu. Izvēlēta atvaļinājumu pieteikumu sistēma.
-## 2. Parauga izpēte
-Lietotāja iesniedza lektora parauga saites: https://github.com/Protagors/plaukts-noliktava . Izpētīts README, tehniskais apraksts un pamācība. Izmantota ideja par kopīgu datu avotu un tikai lasāmiem MCP rīkiem; izvēlēta atšķirīga tehnoloģija (Vercel un PostgreSQL).
-## 3. Izstrādes sākums
-Lietotāja izveidoja publisku GitHub repozitoriju un lūdza sākt izstrādi.
-## MI kļūdu analīze
-Papildināma pēc faktiskām pārbaudēm; kļūdas netiek izdomātas.
+# Kā izstrādāju lietotni ar MI palīdzību
+## Izstrādes pieeja
+Ikdienā plānoju darbu veikalu tīklā, tāpēc man bija svarīgi pirms atvaļinājuma apstiprināšanas redzēt, kurš kolēģis tajā pašā laikā būs prom. Es definēju prasības, izvēlējos demonstrācijas datus un pārbaudīju pieteikuma iesniegšanu un apstiprināšanu. ChatGPT man sniedza programmas kodu, palīdzēja to labot un saglabāt GitHub. Ar Claude pārbaudīju, kā mainās atbildes pēc datu izmaiņām.
+Uzvednes esmu pārfrāzējusi un sagrupējusi pēc izstrādes posmiem.
+## 1. Darbinieka un HR vide
+Izveido divus skatus. Darbiniekam jāvar iesniegt pieteikumu un redzēt tā statusu. HR speciālistam jāvar pārskatīt visus pieteikumus, atvērt vienu ierakstu un pieņemt lēmumu. Demonstrācijai izmanto izdomātus cilvēkus.
+## 2. Aizvietošanas plānošana
+Salīdzini dažādu darbinieku atvaļinājumu periodus vienā pilsētā. Izcel gadījumus, kad sakrīt arī veikals. Parādi kopīgos datumus un darba dienu skaitu. Izslēdz noraidītos pieteikumus.
+## 3. Atlikuma aprēķins
+Par katru pilnu mēnesi pieskaiti 1,67 darba dienas. Parādi aprēķinu uz izvēlēto datumu un atsevišķā tabulā apkopo 2027. gada papildatvaļinājuma dienas par bērniem.
+## 4. Datu imports un piekļuve
+Sagatavo divus CSV importa režīmus, lai varētu ielādēt darbiniekus vai atjaunot tikai atlikumus. Izskaidro, kā nākotnē varētu izmantot esošo kases sistēmas kontu, nekopējot paroles.
+## 5. Pārbaude ar Claude
+Nolasi aktuālos pieteikumus un saskaiti tos pēc statusa. Pēc jauna pieteikuma iesniegšanas atkārto vaicājumu. Pārbaudi arī, kādu atbildi saņemšu par darbinieku, kura sarakstā nav.
+## Ko laboju pēc pārbaudēm
+**Pieslēgšanās.** Pirmajā versijā ievadīju HR atslēgu, bet nebija pogas un Enter nedeva rezultātu. Lūdzu pievienot pogu, Enter atbalstu un servera pārbaudi. Pēc izmaiņām varēju apstiprināt pieteikumu.
+**Viena ieraksta skats.** Salīdzinot sākotnējo tabulu ar O1 prasību, konstatēju, ka pieteikumu nevar atvērt atsevišķi. Ar MI palīdzību pievienoju saiti “Skatīt” un ieraksta numuru lapas adresē.
+**Pārbaužu izvēle.** Sākotnējais MI ieteikums veikt piecus dažādus vaicājumus neaptvēra T2 prasības. Salīdzināju plānu ar darba lapu un atkārtoju vienu jautājumu pēc izmaiņām. Pieteikumu skaits pieauga no 22 līdz 23. Pārbaudīju arī neesošu darbinieku.
+## Secinājums
+No kursa parauga https://github.com/Protagors/plaukts-noliktava pārņēmu ideju dokumentāciju sadalīt pēc lasītāja vajadzībām. Man vērtīgākā pārbaude bija atkārtotais jautājums, jo varēju salīdzināt arī jaunā ieraksta numuru un statusu.

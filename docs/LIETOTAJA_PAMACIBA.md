@@ -31,7 +31,7 @@ Demonstrācijā ir 10 izdomāti darbinieki. Pēc 20.12.2026. pārbaudes bija 23 
 5. Norādi sākuma un beigu datumu (abi ieskaitīti).
 6. Pārbaudi aprēķinātās darba dienas un uzkrājumu. Ja vajadzīgs, ieraksti komentāru.
 7. Nospied **Iesniegt pieteikumu**. Sagaidi saglabāšanas paziņojumu.
-8. Sadaļā **Mani pieteikumi** pārbaudi jauno ierakstu.
+8. Ja profils pēc saglabāšanas mainās, izvēlies to vēlreiz. Sadaļā **Mani pieteikumi** noklikšķini uz sākuma datuma, lai atvērtu vienu ierakstu.
 
 **Praktisks piemērs:** Anna Liepa, ikgadējais atvaļinājums 12.–16.04.2027., piecas darba dienas. Šāds pieteikums demonstrācijā tika saglabāts ar ID 100003. Atkārtoti iesniegt to nav nepieciešams.
 
@@ -48,7 +48,7 @@ Atver administratora vidi, ievadi privāti saņemto HR atslēgu un spied **Piesl
 ### 3.2. Pieteikumu apstrāde
 1. Pārskatā apskati pieteikumu skaitu pēc statusa.
 2. Sadaļā **Pieteikumi** meklē pēc darbinieka, pilsētas, veikala vai statusa.
-3. Pārbaudi periodu, veidu un darba dienu skaitu.
+3. Spied **Skatīt**. Salīdzini periodu, veidu un darba dienu skaitu. Ar pārlūka pogu Atpakaļ atgriezies sarakstā.
 4. Nospied ✓ apstiprināšanai vai × noraidīšanai.
 5. Ja parādās pārklāšanās brīdinājums, izvērtē risku pirms apstiprināšanas.
 6. Pārbaudi atjaunoto statusu.
@@ -77,6 +77,7 @@ Imports paredzēts turpmākai lietošanai ar izdomātiem datiem. Praktiskais imp
 | id | 11 | Unikāls skaitlisks ID |
 | vards | Marta | Vārds |
 | uzvards | Ozoliņa | Uzvārds |
+| amats | Pārdevēja | Norādi arī atjaunojot, lai nezaudētu esošo amatu |
 | pilseta | Rīga | Pilsēta |
 | veikals | Akropole | Veikals |
 | sakuma_uzkrajums | 12.50 | Atlikums darba dienās |

@@ -16,6 +16,9 @@ Rīki tikai lasa. Claude filtrē saņemto sarakstu arī neeksistējoša darbinie
 ## Palaišana
 Node.js, npm install, Vercel CLI (npx vercel dev). Lokāli konfigurē DATABASE_URL un HR_ADMIN_KEY ārpus Git. npm test palaiž validācijas testus. Vercel importē GitHub repozitoriju, pieslēdz Neon, iestata mainīgos un publicē. API inicializē demonstrācijas tabulas.
 ## Validācija un ierobežojumi
-Serveris pārbauda darbinieka ID, datumus, veidu, komentāra garumu; HR atslēga aizsargā statusa maiņu un importu. Publiski lasāmi tikai izdomāti dati. Darba dienas: piecu dienu nedēļa un 2027. gada svētku saraksts; 1,67 dd par pilnu mēnesi. CSV imports, nevis XLSX. Individuāla autentifikācija, maiņu grafiki, pilns kalendārs un atsevišķs ieraksta skats vēl jāpilnveido. Pirms reālas lietošanas nepieciešama piekļuves kontrole katram ierakstam un kases sistēmas SSO iespēju pārbaude.
+Serveris pārbauda darbinieka ID, datumus, veidu, komentāra garumu; HR atslēga aizsargā statusa maiņu un importu. Publiski lasāmi tikai izdomāti dati. Darba dienas: piecu dienu nedēļa un 2027. gada svētku saraksts; 1,67 dd par pilnu mēnesi. CSV imports, nevis XLSX. Individuāla autentifikācija, maiņu grafiki un pilns kalendārs vēl jāpilnveido. Pirms reālas lietošanas nepieciešama piekļuves kontrole katram ierakstam un kases sistēmas SSO iespēju pārbaude.
 ## Pārbaudes
-Lietotāja apstiprināja iesniegšanu un apstiprināšanu. Claude demonstrācijā 22 → 23 pieteikumi; neeksistējošs Pēteris Sniegs nav atrasts. Importa un automātisko testu izpilde nav apstiprināta.
+Pārbaudīju iesniegšanu un apstiprināšanu. Claude demonstrācijā 22 → 23 pieteikumi; neeksistējošs Pēteris Sniegs nav atrasts. Visi pieci validācijas testi izdevās. Importu datubāzē vēl neesmu izmēģinājusi.
+
+## Pieprasījuma ceļš
+index.html ielādē datus ar GET /api/data. Darbinieks nosūta POST uz to pašu adresi. lib/validation.js pārbauda datumus, darbinieka identifikatoru, veidu un komentāru līdz 500 rakstzīmēm. HR izmanto POST /api/auth atslēgas pārbaudei. PATCH /api/data un POST /api/import katrs atsevišķi pārbauda HR atslēgu. Saite /?admin=1&request=100003 atver vienu ierakstu. Adreses parametrs nepiešķir tiesības mainīt datus.
