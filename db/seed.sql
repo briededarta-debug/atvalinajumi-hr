@@ -1,0 +1,6 @@
+INSERT INTO darbinieki (id,vards,uzvards,amats,strukturvieniba) VALUES
+(1,'Anna','Liepa','Personāla speciāliste','Birojs'),(2,'Jānis','Ozols','Tehnoloģiju gids','Rīga'),(3,'Līga','Kalniņa','Veikala vadītāja','Rīga'),(4,'Mārtiņš','Bērziņš','Tehnoloģiju gids','Vidzeme'),(5,'Elīna','Krūmiņa','Tehnoloģiju gids','Kurzeme'),(6,'Roberts','Eglītis','Loģistikas speciālists','Birojs'),(7,'Laura','Ziediņa','Veikala vadītāja','Vidzeme'),(8,'Artūrs','Lapiņš','Tehnoloģiju gids','Latgale'),(9,'Ieva','Vītola','Tehnoloģiju gids','Zemgale'),(10,'Kārlis','Priedītis','Veikala vadītājs','Kurzeme') ON CONFLICT(id) DO NOTHING;
+INSERT INTO pieteikumi (id,darbinieks_id,sakums,beigas,veids,statuss)
+SELECT n, ((n-1)%10)+1, DATE '2027-01-04'+(n-1)*4, DATE '2027-01-04'+(n-1)*4+4,'Ikgadējais', CASE WHEN n%4=0 THEN 'Noraidīts' WHEN n%3=0 THEN 'Gaida' ELSE 'Apstiprināts' END FROM generate_series(1,20) n ON CONFLICT(id) DO NOTHING;
+SELECT setval(pg_get_serial_sequence('darbinieki','id'),(SELECT max(id) FROM darbinieki));
+SELECT setval(pg_get_serial_sequence('pieteikumi','id'),(SELECT max(id) FROM pieteikumi));
